@@ -1,0 +1,144 @@
+body{
+    overflow-y: hidden;
+}
+.main-div{
+    display: flex;
+    gap: 5px;
+}
+
+.left-side{
+    position: relative;
+}
+h2{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+span{
+    background-clip: text;
+    background-image: linear-gradient(to right, rgb(109, 177,236), blue, purple);
+    color: #0000;
+}
+p{
+    font-size: 25px;
+}
+.box1{
+    display: flex;
+    align-items: center;
+    margin-bottom: 30px;
+    gap: 50px;
+    border: 1px solid grey;
+    width: 500px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.text{
+    font-size: 20px;
+    font-weight: 900;
+}
+button{
+    width: 500px;
+    padding: 15px;
+    background-color: rgba(136, 132, 132, 0.19);
+    border: none;
+    border-radius: 10px;
+    font-size: 20px;
+}
+.button3{
+    padding: 20px 20px 20px 20px;
+    background-color: white;
+    width: 500px;
+    height: 100px;
+    position: absolute;
+    top: 750px;
+    /* bottom: 20px; */
+    box-shadow: 0px -1px 5px rgba(7, 1, 0, 0.52);
+}
+.right-side{
+    background-image: linear-gradient(to right, orange, gold);
+    display: flex;
+    gap: 10px;
+    padding: 0 10px 0 10px;
+}
+.image1{
+    object-fit: cover;
+    width: 400px;
+    height: 250px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.image2{
+    object-fit: cover;
+    width: 400px;
+    height: 200px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+.image3{
+    object-fit: cover;
+    width: 400px;
+    height: 280px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+.image4{
+    object-fit: cover;
+    width: 400px;
+    height: 200px;
+    border-radius: 10px;
+}
+.image5{
+    object-fit: cover;
+    width: 400px;
+    height: 240px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+.image6{
+    object-fit: cover;
+    width: 400px;
+    height: 305px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+.image7{
+    object-fit: cover;
+    width: 400px;
+    height: 180px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+.image8{
+    object-fit: cover;
+    width: 400px;
+    height: 250px;
+    border-radius: 10px;
+}
+.image9{
+    object-fit: cover;
+    width: 400px;
+    height: 200px;
+    margin-bottom: 10px;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+
+}
+.image10{
+    object-fit: cover;
+    width: 400px;
+    height: 180px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+.image11{
+    object-fit: cover;
+    width: 400px;
+    height: 270px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+}
+.image12{
+    object-fit: cover;
+    width: 400px;
+    height: 320px;
+    border-radius: 10px;
+}
